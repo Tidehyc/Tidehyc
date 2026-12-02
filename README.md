@@ -54,25 +54,25 @@
 
 ## 开源贡献 · Open Source
 
-[uber/kraken](https://github.com/uber/kraken) <a href="https://github.com/uber/kraken/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/uber/kraken?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Uber 的分布式 P2P Docker 镜像分发系统）贡献者：参与后端可观测性、稳定性与测试方面的优化。
+[dolthub/dolt](https://github.com/dolthub/dolt) <a href="https://github.com/dolthub/dolt/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/dolthub/dolt?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（版本化 SQL 数据库）贡献者：为其 SQL 引擎 go-mysql-server 修复 ST_GeomFromGeoJSON 在 SRID 为 NULL 时的崩溃，并补充回归测试。
 
-*Contributor to [uber/kraken](https://github.com/uber/kraken), Uber's distributed P2P Docker registry: contributed to backend observability, stability, and testing improvements.*
+*Contributor to [dolthub/dolt](https://github.com/dolthub/dolt), the version-controlled SQL database: fixed a panic in its SQL engine (go-mysql-server) — ST_GeomFromGeoJSON on a NULL SRID — with regression tests.*
 
-[go-task/task](https://github.com/go-task/task) <a href="https://github.com/go-task/task/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/go-task/task?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Go 的任务运行器）贡献者：参与离线模式下远端 include 缓存处理与测试方面的优化。
+[redis/go-redis](https://github.com/redis/go-redis) <a href="https://github.com/redis/go-redis/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/redis/go-redis?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Go 的 Redis 客户端）贡献者：修复连接池在 MaxActiveConns 上限处的空闲连接复查问题，并补充回归测试。
 
-*Contributor to [go-task/task](https://github.com/go-task/task), the Go task runner: contributed to offline-mode remote include cache handling and testing improvements.*
+*Contributor to [redis/go-redis](https://github.com/redis/go-redis), the Redis client for Go: fixed the connection pool's idle recheck at the MaxActiveConns cap, with regression tests.*
 
-[redis/go-redis](https://github.com/redis/go-redis) <a href="https://github.com/redis/go-redis/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/redis/go-redis?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Go 的 Redis 客户端）贡献者：参与连接池重新认证时序处理与测试方面的优化。
+[go-task/task](https://github.com/go-task/task) <a href="https://github.com/go-task/task/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/go-task/task?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Go 的任务运行器）贡献者：修复离线模式下远端 include 缓存未命中时的问题，并补充回归测试。
 
-*Contributor to [redis/go-redis](https://github.com/redis/go-redis), the Redis client for Go: contributed to connection pool re-authentication timing handling and testing improvements.*
+*Contributor to [go-task/task](https://github.com/go-task/task), the Go task runner: fixed offline-mode handling of remote includes on cache miss, with regression tests.*
 
-[dolthub/dolt](https://github.com/dolthub/dolt) <a href="https://github.com/dolthub/dolt/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/dolthub/dolt?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（版本化 SQL 数据库）贡献者：为其 SQL 引擎 go-mysql-server 修复 ST_GeomFromGeoJSON 在 SRID 为 NULL 时的崩溃（关闭 #12600），并补充回归测试。
+[nats-io/nats.go](https://github.com/nats-io/nats.go) <a href="https://github.com/nats-io/nats.go/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/nats-io/nats.go?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Go 的 NATS 消息客户端）贡献者：修复 JetStream Object Store 读取时持锁阻塞导致的 Close 死锁，并补充回归测试。
 
-*Contributor to [dolthub/dolt](https://github.com/dolthub/dolt), the version-controlled SQL database: fixed a panic in its SQL engine (go-mysql-server) — ST_GeomFromGeoJSON on a NULL SRID, closing #12600 — with regression tests.*
+*Contributor to [nats-io/nats.go](https://github.com/nats-io/nats.go), the Go client for NATS: fixed a deadlock where Object Store reads held a lock across a blocking network read, blocking Close(), with regression tests.*
 
-[nats-io/nats.go](https://github.com/nats-io/nats.go) <a href="https://github.com/nats-io/nats.go/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/nats-io/nats.go?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Go 的 NATS 消息客户端）贡献者：修复 JetStream Object Store 读取时持锁阻塞导致的 Close 死锁（关闭 #2273），并补充回归测试。
+[uber/kraken](https://github.com/uber/kraken) <a href="https://github.com/uber/kraken/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/uber/kraken?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Uber 的分布式 P2P Docker 镜像分发系统）贡献者：修复后端配置解析错误处理（错误信息指错组件、丢弃原始错误），重新启用自 2019 年被 skip 的 4 个 TLS 测试，并补充回归测试。
 
-*Contributor to [nats-io/nats.go](https://github.com/nats-io/nats.go), the Go client for NATS: fixed a deadlock where Object Store reads held a lock across a blocking network read, blocking Close() — closing #2273 — with regression tests.*
+*Contributor to [uber/kraken](https://github.com/uber/kraken), Uber's distributed P2P Docker registry: fixed backend config-parse error handling (misattributed messages, discarded causes) and re-enabled four TLS tests skipped since 2019, with regression tests.*
 
 ---
 
