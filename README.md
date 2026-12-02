@@ -70,6 +70,10 @@
 
 *Contributor to [dolthub/dolt](https://github.com/dolthub/dolt), the version-controlled SQL database: fixed a panic in its SQL engine (go-mysql-server) — ST_GeomFromGeoJSON on a NULL SRID, closing #12600 — with regression tests.*
 
+[nats-io/nats.go](https://github.com/nats-io/nats.go) <a href="https://github.com/nats-io/nats.go/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/nats-io/nats.go?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Go 的 NATS 消息客户端）贡献者：修复 JetStream Object Store 读取时持锁阻塞导致的 Close 死锁（关闭 #2273），并补充回归测试。
+
+*Contributor to [nats-io/nats.go](https://github.com/nats-io/nats.go), the Go client for NATS: fixed a deadlock where Object Store reads held a lock across a blocking network read, blocking Close() — closing #2273 — with regression tests.*
+
 ---
 
 ## 早期项目 · Earlier Work
