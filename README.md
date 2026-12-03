@@ -62,6 +62,10 @@
 
 *Contributor to [redis/go-redis](https://github.com/redis/go-redis), the Redis client for Go: fixed the connection pool's idle recheck at the MaxActiveConns cap, with regression tests.*
 
+[gofr-dev/gofr](https://github.com/gofr-dev/gofr) <a href="https://github.com/gofr-dev/gofr/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/gofr-dev/gofr?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Go 的 Web 框架）贡献者：修复 WebSocket 升级中间件劫持任意 GET 路由、耗尽文件描述符的问题，并补充回归测试。
+
+*Contributor to [gofr-dev/gofr](https://github.com/gofr-dev/gofr), the Go web framework: fixed the WebSocket upgrade middleware hijacking arbitrary GET routes and exhausting file descriptors, with regression tests.*
+
 [go-task/task](https://github.com/go-task/task) <a href="https://github.com/go-task/task/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/go-task/task?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Go 的任务运行器）贡献者：修复离线模式下远端 include 缓存未命中时的问题，并补充回归测试。
 
 *Contributor to [go-task/task](https://github.com/go-task/task), the Go task runner: fixed offline-mode handling of remote includes on cache miss, with regression tests.*
