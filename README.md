@@ -70,9 +70,9 @@
 
 *Contributor to [go-task/task](https://github.com/go-task/task), the Go task runner: fixed offline-mode handling of remote includes on cache miss, with regression tests.*
 
-[nats-io/nats.go](https://github.com/nats-io/nats.go) <a href="https://github.com/nats-io/nats.go/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/nats-io/nats.go?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Go 的 NATS 消息客户端）贡献者：修复 JetStream Object Store 读取时持锁阻塞导致的 Close 死锁，并补充回归测试。
+[nats-io/nats.go](https://github.com/nats-io/nats.go) <a href="https://github.com/nats-io/nats.go/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/nats-io/nats.go?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Go 的 NATS 消息客户端）贡献者：修复 JetStream Object Store 的 Close 死锁与首连前 header 请求失败，并补充回归测试。
 
-*Contributor to [nats-io/nats.go](https://github.com/nats-io/nats.go), the Go client for NATS: fixed a deadlock where Object Store reads held a lock across a blocking network read, blocking Close(), with regression tests.*
+*Contributor to [nats-io/nats.go](https://github.com/nats-io/nats.go), the Go client for NATS: fixed a deadlock where Object Store reads held a lock across a blocking network read, blocking Close(), and headered requests failing before the first connect, with regression tests.*
 
 [uber/kraken](https://github.com/uber/kraken) <a href="https://github.com/uber/kraken/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/uber/kraken?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Uber 的分布式 P2P Docker 镜像分发系统）贡献者：修复后端配置解析错误处理（错误信息指错组件、丢弃原始错误），重新启用自 2019 年被 skip 的 4 个 TLS 测试，并补充回归测试。
 
