@@ -78,6 +78,10 @@
 
 *Contributor to [uber/kraken](https://github.com/uber/kraken), Uber's distributed P2P Docker registry: fixed backend config-parse error handling (misattributed messages, discarded causes) and re-enabled four TLS tests skipped since 2019, with regression tests.*
 
+[modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) <a href="https://github.com/modelcontextprotocol/go-sdk/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/modelcontextprotocol/go-sdk?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（MCP 官方 Go SDK）贡献者：修复 ServerSession.Close 与迟到 subscriptions/listen 的竞态挂死，并补充确定性回归测试。
+
+*Contributor to [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk), the official Go SDK for MCP: fixed a race where a late subscriptions/listen could hang ServerSession.Close forever, with a deterministic regression test.*
+
 ---
 
 ## 早期项目 · Earlier Work
