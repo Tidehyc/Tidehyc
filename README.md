@@ -54,9 +54,9 @@
 
 ## 开源贡献 · Open Source
 
-[dolthub/dolt](https://github.com/dolthub/dolt) <a href="https://github.com/dolthub/dolt/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/dolthub/dolt?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（版本化 SQL 数据库）贡献者：为其 SQL 引擎 go-mysql-server 修复 ST_GeomFromGeoJSON 在 SRID 为 NULL 时的崩溃，并补充回归测试。
+[dolthub/dolt](https://github.com/dolthub/dolt) <a href="https://github.com/dolthub/dolt/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/dolthub/dolt?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（版本化 SQL 数据库）贡献者：为其 SQL 引擎 go-mysql-server 修复 ST_GeomFromGeoJSON 在 SRID 为 NULL 时的崩溃，以及未选数据库时 DELETE FROM db.tbl 无 WHERE 误报 database not found 的问题，并补充回归测试。
 
-*Contributor to [dolthub/dolt](https://github.com/dolthub/dolt), the version-controlled SQL database: fixed a panic in its SQL engine (go-mysql-server) — ST_GeomFromGeoJSON on a NULL SRID — with regression tests.*
+*Contributor to [dolthub/dolt](https://github.com/dolthub/dolt), the version-controlled SQL database: fixed a panic in its SQL engine (go-mysql-server) — ST_GeomFromGeoJSON on a NULL SRID — and DELETE FROM db.tbl without a WHERE clause wrongly failing with "database not found" when no database is selected, with regression tests.*
 
 [redis/go-redis](https://github.com/redis/go-redis) <a href="https://github.com/redis/go-redis/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/redis/go-redis?style=flat-square&labelColor=1F2937&color=1F2937&logo=github"></a>（Go 的 Redis 客户端）贡献者：修复连接池在 MaxActiveConns 上限处的空闲连接复查问题，并补充回归测试。
 
