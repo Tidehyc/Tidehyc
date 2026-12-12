@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" role="img" aria-label="Tide — AI Agent, Go and Rust Backend, Xiamen University">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="85%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-dark" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#F97316" fill-opacity="0.18"/>
+    </pattern>
+    <clipPath id="card-clip-dark">
+      <rect x="0.5" y="0.5" width="859" height="199" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <rect x="0" y="0" width="860" height="200" fill="url(#bg-dark)"/>
+    <rect x="0" y="0" width="860" height="200" fill="url(#glow-dark)"/>
+    <rect x="540" y="16" width="300" height="168" fill="url(#dots-dark)"/>
+
+    <!-- Subtle tide wave geometry -->
+    <path d="M 490 198 C 565 148, 635 162, 705 118 C 760 84, 815 92, 865 62" fill="none" stroke="#F97316" stroke-width="1.5" stroke-opacity="0.24"/>
+    <path d="M 525 204 C 595 162, 665 174, 730 136 C 782 106, 825 112, 868 88" fill="none" stroke="#F97316" stroke-width="1.5" stroke-opacity="0.36"/>
+    <path d="M 565 208 C 630 176, 695 186, 755 154 C 800 130, 835 134, 870 116" fill="none" stroke="#F97316" stroke-width="1.25" stroke-opacity="0.18"/>
+
+    <!-- Left accent bar -->
+    <rect x="0" y="0" width="5" height="200" fill="#F97316"/>
+
+    <!-- Eyebrow pill -->
+    <rect x="44" y="28" width="268" height="24" rx="12" fill="#F97316" fill-opacity="0.14" stroke="#F97316" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="58" cy="40" r="3.5" fill="#F97316"/>
+    <text x="69" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#FDBA74">AI AGENT · GO &amp; RUST BACKEND</text>
+
+    <!-- Main display title -->
+    <text x="44" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8" fill="#F0F6FC">Tide</text>
+    <text x="142" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="500" fill="#8B949E">@Tidehyc</text>
+
+    <!-- Subtitle -->
+    <text x="44" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#C9D1D9">Xiamen University · Open Source Contributor</text>
+
+    <!-- Bottom mono line -->
+    <text x="44" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#8B949E">Building coding agents, backend systems, and upstream fixes.</text>
+
+    <!-- Top-right personal site pill -->
+    <rect x="668" y="28" width="152" height="28" rx="14" fill="#21262D" stroke="#30363D" stroke-width="1"/>
+    <text x="744" y="46" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#FB923C">tidehyc.github.io ↗</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="859" height="199" rx="14" fill="none" stroke="#30363D" stroke-width="1"/>
+</svg>
