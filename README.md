@@ -38,7 +38,7 @@
 
 | 项目 | 核心修复与测试 | PR |
 | :--- | :--- | :--- |
-| **[openclaw/openclaw](https://github.com/openclaw/openclaw)**<br><a href="https://github.com/openclaw/openclaw/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/openclaw/openclaw?style=flat-square&label=&color=1F2937&logo=github"></a> | 修复 Antigravity 启动错误向 Telegram 等聊天用户发送无法执行的桌面设置指令，改为简短提示并保留完整诊断 | [#229242](https://github.com/openclaw/openclaw/pull/229242) |
+| **[openclaw/openclaw](https://github.com/openclaw/openclaw)**<br><a href="https://github.com/openclaw/openclaw/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/openclaw/openclaw?style=flat-square&label=&color=1F2937&logo=github"></a> | 修复 Claude Code 聊天刷新后浏览器登录卡消失导致 Agent 干等 15 分钟的问题：新增 WeakMap 缓存的 `hasBrowserToolHistory` 检测 `mcp__openclaw__browser` 历史以触发 Gateway 恢复，并补双侧回归测试 | [#232745](https://github.com/openclaw/openclaw/pull/232745) |
 | **[modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk)**<br><a href="https://github.com/modelcontextprotocol/go-sdk/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/modelcontextprotocol/go-sdk?style=flat-square&label=&color=1F2937&logo=github"></a> | 修复 `ServerSession.Close` 与迟到 `subscriptions/listen` 的竞态挂死，并补充确定性回归测试 | [#1572](https://github.com/modelcontextprotocol/go-sdk/pull/1572) |
 | **[gofr-dev/gofr](https://github.com/gofr-dev/gofr)**<br><a href="https://github.com/gofr-dev/gofr/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/gofr-dev/gofr?style=flat-square&label=&color=1F2937&logo=github"></a> | 限制 WebSocket 升级中间件仅作用于标记路由，杜绝普通 GET 劫持与 FD 耗尽，并补回归测试 | [#4662](https://github.com/gofr-dev/gofr/pull/4662) |
 | **[nats-io/nats.go](https://github.com/nats-io/nats.go)**<br><a href="https://github.com/nats-io/nats.go/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/nats-io/nats.go?style=flat-square&label=&color=1F2937&logo=github"></a> | 将阻塞 `net.Conn.Read` 移出对象锁，解除 JetStream Object Store `Close()` 死锁并补集成回归测试 | [#2278](https://github.com/nats-io/nats.go/pull/2278) |
@@ -50,10 +50,10 @@
 <br>
 
 - **[openclaw/openclaw](https://github.com/openclaw/openclaw)**（`396k★` · 4 PRs）
-  - [#232745](https://github.com/openclaw/openclaw/pull/232745) `2026-12-25` — 修复 Claude Code 聊天中浏览器登录卡刷新页面后消失、agent 干等的问题
+  - [#232745](https://github.com/openclaw/openclaw/pull/232745) `2026-12-25` — 修复 Claude Code 聊天中浏览器登录卡刷新页面后消失、agent 干等的问题 `精选`
   - [#232052](https://github.com/openclaw/openclaw/pull/232052) `2026-12-25` — 修复 `openclaw update --json` 更新成功后 `confirmedAtMs` 恒为 null 且 stderr 无进度的问题
   - [#231015](https://github.com/openclaw/openclaw/pull/231015) `2026-12-23` — 修复个人助手快速上手在已 onboard 安装上跑不通的问题（`channels login` 缺 `--channel`、minimal config 被整块替换）
-  - [#229242](https://github.com/openclaw/openclaw/pull/229242) `2026-12-22` — 修复 Antigravity 启动错误向聊天用户发送无法执行的桌面设置指令，改为简短提示并保留完整诊断 `精选`
+  - [#229242](https://github.com/openclaw/openclaw/pull/229242) `2026-12-22` — 修复 Antigravity 启动错误向聊天用户发送无法执行的桌面设置指令，改为简短提示并保留完整诊断
 - **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)**（`188k★` · 2 PRs）
   - [#17902](https://github.com/Significant-Gravitas/AutoGPT/pull/17902) `2026-12-25` — 修复运行输入含超出 64 位范围整数时返回 500 的问题，改为带输入名的 400 校验错误
   - [#18147](https://github.com/Significant-Gravitas/AutoGPT/pull/18147) `2026-12-24` — 修复 GitHub tree 链接未对标签/分支名做 percent-encode 导致特殊字符拼坏 URL 的问题
