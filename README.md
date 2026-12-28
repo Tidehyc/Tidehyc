@@ -34,7 +34,7 @@
 
 <!-- OSS:START -->
 
-> 已向 **12 个**上游开源项目合入 **22 个** Bug 修复与回归测试 —— 下表展示精选 **5 项**代表修复，完整列表见下方按仓库分组归档。
+> 已向 **13 个**上游开源项目合入 **23 个** Bug 修复与回归测试 —— 下表展示精选 **5 项**代表修复，完整列表见下方按仓库分组归档。
 
 | 项目 | 核心修复与测试 | PR |
 | :--- | :--- | :--- |
@@ -45,7 +45,7 @@
 | **[redis/go-redis](https://github.com/redis/go-redis)**<br><a href="https://github.com/redis/go-redis/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/redis/go-redis?style=flat-square&label=&color=1F2937&logo=github"></a> | 修复连接池触及 `MaxActiveConns` 上限时的空闲连接复查逻辑，消除重认证后误报池耗尽 | [#4333](https://github.com/redis/go-redis/pull/4333) |
 
 <details>
-<summary><b>查看全部 22 个已合并 PR（按仓库分组 · 共 12 个项目）</b> —— 点击展开</summary>
+<summary><b>查看全部 23 个已合并 PR（按仓库分组 · 共 13 个项目）</b> —— 点击展开</summary>
 
 <br>
 
@@ -55,6 +55,8 @@
   - [#232052](https://github.com/openclaw/openclaw/pull/232052) `2026-12-25` — 修复 `openclaw update --json` 更新成功后 `confirmedAtMs` 恒为 null 且 stderr 无进度的问题
   - [#231015](https://github.com/openclaw/openclaw/pull/231015) `2026-12-23` — 修复个人助手快速上手在已 onboard 安装上跑不通的问题（`channels login` 缺 `--channel`、minimal config 被整块替换）
   - [#229242](https://github.com/openclaw/openclaw/pull/229242) `2026-12-22` — 修复 Antigravity 启动错误向聊天用户发送无法执行的桌面设置指令，改为简短提示并保留完整诊断
+- **[Tencent/WeKnora](https://github.com/Tencent/WeKnora)**（`40.1k★` · 1 PR）
+  - [#7281](https://github.com/Tencent/WeKnora/pull/7281) `2026-12-28` — 修复原文预览只高亮首个分块的问题，read_document 加载的每个分块都会在 Markdown 正文实际高亮
 - **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)**（`188k★` · 2 PRs）
   - [#17902](https://github.com/Significant-Gravitas/AutoGPT/pull/17902) `2026-12-25` — 修复运行输入含超出 64 位范围整数时返回 500 的问题，改为带输入名的 400 校验错误
   - [#18147](https://github.com/Significant-Gravitas/AutoGPT/pull/18147) `2026-12-24` — 修复 GitHub tree 链接未对标签/分支名做 percent-encode 导致特殊字符拼坏 URL 的问题
