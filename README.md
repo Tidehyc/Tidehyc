@@ -34,7 +34,7 @@
 
 <!-- OSS:START -->
 
-> 已向 **14 个**上游开源项目合入 **25 个** Bug 修复与回归测试 —— 下表展示精选 **5 项**代表修复，完整列表见下方按仓库分组归档。
+> 已向 **15 个**上游开源项目合入 **26 个** Bug 修复与回归测试 —— 下表展示精选 **5 项**代表修复，完整列表见下方按仓库分组归档。
 
 | 项目 | 核心修复与测试 | PR |
 | :--- | :--- | :--- |
@@ -45,10 +45,12 @@
 | **[redis/go-redis](https://github.com/redis/go-redis)**<br><a href="https://github.com/redis/go-redis/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/redis/go-redis?style=flat-square&label=&color=1F2937&logo=github"></a> | 修复连接池触及 `MaxActiveConns` 上限时的空闲连接复查逻辑，消除重认证后误报池耗尽 | [#4333](https://github.com/redis/go-redis/pull/4333) |
 
 <details>
-<summary><b>查看全部 25 个已合并 PR（按仓库分组 · 共 14 个项目）</b> —— 点击展开</summary>
+<summary><b>查看全部 26 个已合并 PR（按仓库分组 · 共 15 个项目）</b> —— 点击展开</summary>
 
 <br>
 
+- **[pulumi/pulumi](https://github.com/pulumi/pulumi)**（`26.1k★` · 1 PR）
+  - [#26353](https://github.com/pulumi/pulumi/pull/26353) `2026-12-30` — 修复 `joinStore.Values()` 迭代器复用失效与并发迭代 data race，避免并发 map 写崩溃
 - **[modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk)**（`4.3k★` · 1 PR）
   - [#1714](https://github.com/modelcontextprotocol/rust-sdk/pull/1714) `2026-12-29` — 修复服务端取消订阅且通知缓冲区已满时误报 Abrupt 错误并回发多余取消通知的问题，改为以 Cancelled 干净结束
 - **[openclaw/openclaw](https://github.com/openclaw/openclaw)**（`396k★` · 5 PRs）
